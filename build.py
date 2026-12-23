@@ -55,7 +55,7 @@ def table_categories(data):
         )
     return (
         '<table><caption>Prix relevés au Maroc le %s. Le détail, enseigne par enseigne, '
-        'est sur la page <a href="/guides/prix-powerbank-maroc.html">relevé de prix</a>.</caption>'
+        'est sur la page <a href="/guides/prix-power-banks-maroc.html">relevé de prix</a>.</caption>'
         '<thead><tr><th>Famille</th><th class="num">À partir de</th><th class="num">Jusqu\'à</th>'
         '<th>Pour quoi faire</th></tr></thead><tbody>%s</tbody></table>'
     ) % (data["releve"], "".join(rows))
@@ -109,7 +109,7 @@ HEAD = """<!doctype html>
   <a class="brand" href="/">Powerbank<span>Maroc</span></a>
   <nav class="site">
     <a href="/guides/quel-power-bank-choisir-maroc.html">Choisir</a>
-    <a href="/guides/prix-powerbank-maroc.html">Prix</a>
+    <a href="/guides/prix-power-banks-maroc.html">Prix</a>
     <a href="/guides/capacite-et-recharges.html">Capacité</a>
     <a href="/guides/charge-rapide.html">Charge rapide</a>
     <a href="/guides/acheter-power-bank.html">Acheter</a>
@@ -121,8 +121,8 @@ HEAD = """<!doctype html>
 FOOT = """</div></main>
 <footer class="site"><div class="wrap">
   <p><strong>{sitename}</strong> — {tagline}. Édition indépendante, Maroc.</p>
-  <p>Les prix publiés sont relevés à la date indiquée sur des pages publiques de revendeurs marocains et peuvent avoir changé depuis. Ce site ne vend pas d'outillage.</p>
-  <p>Aucune commission ne nous est versée aujourd'hui : les liens renvoient vers les revendeurs dont nous citons les prix, et aucun commerçant ne paie pour figurer dans un classement.</p>
+  <p>Les prix publiés sont relevés à la date indiquée sur des pages publiques de revendeurs marocains et peuvent avoir changé depuis. Ce site ne vend rien : il publie des guides et des relevés de prix.</p>
+  <p>Certains liens vers AliExpress sont affiliés : si vous achetez après avoir cliqué, AliExpress nous verse une commission, sans que le prix que vous payez change. Les prix des revendeurs marocains sont relevés sans contrepartie.</p>
   <p><a href="/a-propos.html">À propos</a> · <a href="/contact.html">Contact</a> · <a href="/confidentialite.html">Confidentialité et cookies</a></p>
   <p>Contact : <a href="mailto:{email}">{email}</a> · Dernière mise à jour : {today}</p>
 </div></footer>
@@ -132,34 +132,24 @@ FOOT = """</div></main>
 
 NEXT_STEPS = {
     "guides/quel-power-bank-choisir-maroc.html": [
-        ("/guides/prix-powerbank-maroc.html", "le relevé de prix des perceuses au Maroc",
-         "Avant de fixer un budget, regardez ce que coûtent réellement les modèles vendus ici :"),
-        ("/guides/capacite-et-recharges.html", "percussion ou visseuse",
-         "Si vous hésitez encore entre les deux familles, la décision tient en une page :"),
+        ("/guides/prix-power-banks-maroc.html", "le relevé de prix au Maroc"),
+        ("/guides/capacite-et-recharges.html", "capacité et recharges réelles"),
     ],
-    "guides/prix-powerbank-maroc.html": [
-        ("/guides/quel-power-bank-choisir-maroc.html", "le guide de choix par usage",
-         "Un prix ne dit pas si l'outil vous convient : le guide de choix part de vos murs et de vos travaux :"),
-        ("/guides/acheter-power-bank.html", "les accessoires à prévoir",
-         "Et le budget ne s'arrête pas à la machine : voici ce qu'il faut ajouter :"),
+    "guides/prix-power-banks-maroc.html": [
+        ("/guides/quel-power-bank-choisir-maroc.html", "le guide de choix par téléphone"),
+        ("/guides/charge-rapide.html", "la charge rapide"),
     ],
     "guides/capacite-et-recharges.html": [
-        ("/guides/charge-rapide.html", "percer un mur en béton sans le massacrer",
-         "Une fois la machine choisie, reste le geste : la méthode et les chevilles :"),
-        ("/guides/prix-powerbank-maroc.html", "les prix relevés",
-         "Les deux familles, comparées en dirhams chez les revendeurs marocains :"),
+        ("/guides/charge-rapide.html", "la charge rapide"),
+        ("/guides/prix-power-banks-maroc.html", "les prix relevés au Maroc"),
     ],
     "guides/charge-rapide.html": [
-        ("/guides/acheter-power-bank.html", "les forets et chevilles qui vont avec",
-         "Le bon foret et la bonne cheville font plus que la machine :"),
-        ("/guides/capacite-et-recharges.html", "choisir la machine adaptée",
-         "Si votre perceuse n'arrive pas à percer le béton, le problème est peut-être la machine :"),
+        ("/guides/acheter-power-bank.html", "le câble et les accessoires"),
+        ("/guides/capacite-et-recharges.html", "capacité et recharges réelles"),
     ],
     "guides/acheter-power-bank.html": [
-        ("/guides/charge-rapide.html", "percer un mur en béton",
-         "Les accessoires ne servent à rien sans la méthode :"),
-        ("/guides/quel-power-bank-choisir-maroc.html", "le guide de choix",
-         "Et si vous partez de zéro, commencez par le choix de la machine :"),
+        ("/guides/quel-power-bank-choisir-maroc.html", "le guide de choix"),
+        ("/guides/charge-rapide.html", "la charge rapide"),
     ],
 }
 
@@ -168,17 +158,18 @@ def next_steps(path):
     items = NEXT_STEPS.get(path.lstrip("/"))
     if not items:
         return ""
-    rows = []
-    for href, label, sentence in items:
-        rows.append(f'<p>{sentence} <a href="{href}">{label}</a>.</p>')
-    return ('<hr><div class="note"><strong>La suite logique</strong>'
-            + "".join(rows) + "</div>")
+    rows = "".join('<p><a href="%s">%s</a></p>' % (href, label) for href, label in items)
+    return '<hr><div class="note"><strong>\u00c0 lire ensuite</strong>' + rows + '</div>'
 
+
+
+def aff_block():
+    return ('<aside class="aff"><h2>Le même genre de produit sur AliExpress</h2><p>AliExpress vend aussi des batteries externes, souvent moins cher à l\'achat. Deux choses changent : le prix est affiché en dollars, et depuis le 1<sup>er</sup> juillet 2022 tout achat en ligne est taxé à l\'importation au Maroc, TVA de 20 % comprise, quelle que soit la valeur du colis (voir la <a href="https://aliexpress.tmbtpstudio.com/douane-aliexpress-maroc.html">page douane</a>). Comptez deux à quatre semaines de livraison.</p><p><a class="cta" href="https://rzekl.com/g/1e8d114494a0ebaf6e2316525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fw%2Fwholesale-power-bank-20000mah.html&subid=powerbank" rel="sponsored nofollow noopener" target="_blank">Voir les power banks sur AliExpress</a></p><p class="small">Lien affilié : si vous achetez après avoir cliqué, AliExpress nous verse une commission. Le prix que vous payez ne change pas, et aucun revendeur marocain ne paie pour figurer dans nos relevés.</p></aside>')
 
 def render(page, data, today):
     body = page["body"]
-    body = body.replace("{prix_categories}", table_categories(data))
-    body = body.replace("{prix_table}", table_prix(data))
+    body = body.replace("{prix_categories}", table_categories(data) + aff_block())
+    body = body.replace("{prix_table}", table_prix(data) + aff_block())
     body = body.replace("{releve}", data["releve"])
     is_article = page["path"].startswith("/guides/")
     jsonld = json.dumps({
@@ -187,7 +178,7 @@ def render(page, data, today):
         "headline": page["h1"],
         "description": page["description"],
         "datePublished": "2026-12-22",
-        "dateModified": "2026-12-22",
+        "dateModified": datetime.date.today().isoformat(),
         "inLanguage": "fr-MA",
         "author": {"@type": "Organization", "name": SITE["name"]},
         "publisher": {"@type": "Organization", "name": SITE["name"]},
@@ -226,13 +217,13 @@ def main():
         html = render(page, data, today)
         rel = page["path"].lstrip("/") or "index.html"
         total += write(rel, html)
-        urls.append((SITE["base"] + page["path"], "2026-12-22"))
+        urls.append((SITE["base"] + page["path"], datetime.date.today().isoformat()))
     write("404.html", HEAD.format(title="Page introuvable — Powerbank Maroc",
           description="Cette page n'existe pas.", base=SITE["base"], path="/404.html",
           sitename=SITE["name"], jsonld="{}") +
           '<p class="kicker">Erreur 404</p><h1>Cette page n\'existe pas</h1>'
           '<p>Le lien est peut-être ancien. Revenez à <a href="/">l\'accueil</a> ou consultez '
-          'le <a href="/guides/prix-powerbank-maroc.html">relevé de prix</a>.</p>' +
+          'le <a href="/guides/prix-power-banks-maroc.html">relevé de prix</a>.</p>' +
           FOOT.format(sitename=SITE["name"], tagline=SITE["tagline"], email=SITE["email"], today=today))
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

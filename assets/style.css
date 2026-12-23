@@ -64,3 +64,7 @@ tr.group th{background:#eef2f6;font-size:13px;text-transform:uppercase;letter-sp
 .warn strong{display:block;margin-bottom:4px}
 
 .releve-line{background:var(--accent-soft);border-radius:6px;padding:12px 14px;font:15px/1.5 ui-sans-serif,system-ui,sans-serif;color:#22415a;margin:22px 0 4px}
+
+.aff{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--good);padding:16px 18px;margin:26px 0;font-size:16px}
+.aff h2{font-size:20px;margin:0 0 8px}
+.aff p.small{font:13px/1.5 ui-sans-serif,system-ui,sans-serif;color:#7a7167;margin:8px 0 0}
