@@ -39,14 +39,14 @@ PAGES.append(dict(
 <h2>Les guides</h2>
 <div class="cards">
   <div class="card"><h3><a href="/guides/quel-power-bank-choisir-maroc.html">Quel power bank choisir</a></h3><p>Capacité réelle, mAh et Wh, câble intégré, nombre de ports : ce qui compte vraiment.</p></div>
-  <div class="card"><h3><a href="/guides/prix-power-banks-maroc.html">Prix relevés au Maroc</a></h3><p>Quatorze modèles, leur prix en dirhams, l'enseigne et la date du relevé. Sans prix inventés.</p></div>
+  <div class="card"><h3><a href="/guides/prix-power-banks-maroc.html">Prix relevés au Maroc</a></h3><p>Vingt modèles, leur prix en dirhams, l'enseigne et la date du relevé. Sans prix inventés.</p></div>
   <div class="card"><h3><a href="/guides/capacite-et-recharges.html">Capacité et recharges</a></h3><p>Combien de recharges réelles donner un 10 000 ou un 20 000 mAh, avec le calcul et ses hypothèses.</p></div>
   <div class="card"><h3><a href="/guides/charge-rapide.html">La charge rapide</a></h3><p>PD, QC, watts et câbles : pourquoi le même power bank charge vite un téléphone et lentement un autre.</p></div>
   <div class="card"><h3><a href="/guides/acheter-power-bank.html">Acheter au Maroc</a></h3><p>Capacité réelle contre annoncée, sécurité, garantie, et ce qu'il faut vérifier avant de payer.</p></div>
 </div>
 
 <h2>Dernier relevé de prix</h2>
-<p>Notre relevé le plus récent date du <strong>{releve}</strong>. Il couvre les modèles de 5 000 à 20 000 mAh chez Marjane Mall, Gigabit, Amkoy et Connecto, en marques courantes et en marques établies. Les promotions changent vite : chaque ligne porte sa date.</p>
+<p>Notre relevé le plus récent date du <strong>{releve}</strong>. Il couvre les modèles de 5 000 à 20 000 mAh chez Marjane Mall, Gigabit, Amkoy, Connecto, Electromax, The Good Place et Electroest, en marques courantes et en marques établies. Les promotions changent vite : chaque ligne porte sa date.</p>
 <p><a href="/guides/prix-power-banks-maroc.html">Voir le relevé complet</a></p>
 
 <h2>Comment nous travaillons</h2>
@@ -102,7 +102,12 @@ PAGES.append(dict(
 <h2>6. Combien ça coûte, en dirhams</h2>
 <p>Les compacts de 5 000 à 10 000 mAh relevés le 23 décembre 2026 vont de 119 à 299 DH. Les 20 000 mAh vont de 199 à 259 DH, avec un Anker à 399 DH et un Anker 30 W à 499 DH. L'écart de prix entre une marque inconnue et une marque établie n'est pas décoratif : il achète la capacité réelle, la sécurité des cellules et une garantie.</p>
 
-<h2>7. Avant de payer, cinq vérifications</h2>
+<h2>7. Le poids et la taille, dans la vraie vie</h2>
+<p>Les fiches donnent rarement le poids, et c'est pourtant ce qui décide si l'appareil reste dans le sac. Ordres de grandeur : un 5 000 mAh pèse 120 à 150 g, un 10 000 mAh 200 à 250 g, un 20 000 mAh 350 à 400 g. Un 20 000 mAh de marque établie avec charge rapide peut approcher 450 g.</p>
+<p>Un appareil de 400 g dans une poche de veste, cela se sent. Dans un sac à dos, non. Si l'idée est de l'avoir toujours sur soi, un 10 000 mAh est le bon compromis ; si c'est pour un week-end ou un déplacement, le 20 000 mAh reste dans le sac et le poids n'a plus d'importance.</p>
+<p>Vérifiez aussi l'épaisseur : certains modèles 20 000 mAh sont deux fois plus épais qu'un téléphone et ne rentrent pas dans une poche. La fiche donne les dimensions en millimètres, encore faut-il les lire.</p>
+
+<h2>8. Avant de payer, cinq vérifications</h2>
 <ol>
   <li>La capacité utile annoncée est-elle cohérente avec le prix ? (un 30 000 mAh à 150 DH est un mensonge)</li>
   <li>La puissance est-elle indiquée en watts, avec le protocole (PD, QC) ?</li>
@@ -124,7 +129,7 @@ PAGES.append(dict(
     kicker="Relevé de prix",
     title="Prix des power banks au Maroc : relevé daté de décembre 2026",
     h1="Prix des power banks au Maroc, relevé du 23 décembre 2026",
-    description="Quatorze power banks avec leur prix en dirhams, l'enseigne et la date du relevé : 5 000 à 20 000 mAh chez Marjane Mall, Gigabit, Amkoy et Connecto.",
+    description="Vingt power banks avec leur prix en dirhams, l'enseigne et la date du relevé : 5 000 à 20 000 mAh chez Marjane Mall, Gigabit, Amkoy, Connecto, Electromax, The Good Place et Electroest.",
     date="23 décembre 2026",
     read="5 min",
     body="""
@@ -155,6 +160,18 @@ PAGES.append(dict(
   <li>Demandez la facture, indispensable pour la garantie.</li>
   <li>Vérifiez que la fiche indique la puissance en watts et le protocole, pas seulement « charge rapide ».</li>
   <li>Comparez le poids : un 20 000 mAh pèse environ 350 à 400 g, un modèle annoncé à 250 g pour cette capacité est suspect.</li>
+</ul>
+
+<h2>Où acheter, et ce que ça change</h2>
+<p>Les grandes surfaces et Marjane Mall couvrent les marques courantes et les modèles d'entrée de gamme, avec des promotions fréquentes et un retrait en magasin. Les boutiques tech en ligne (Gigabit, Amkoy, Connecto) sont souvent les moins chères sur Xiaomi et Anker, avec un choix plus large et un service après-vente plus léger.</p>
+<p>Ce que ça change concrètement : sur une batterie, la garantie est le seul recours en cas de problème, et une boutique qui répond vaut quelques dirhams de plus. Si l'écart de prix est de 20 DH, prenez celui qui a une adresse au Maroc et une facture.</p>
+
+<h2>Ce qu'il faut vérifier avant de commander</h2>
+<ul>
+  <li>La capacité et la puissance en watts, pas seulement le nombre de mAh.</li>
+  <li>Le port d'entrée : USB-C permet de recharger l'appareil deux fois plus vite que micro-USB.</li>
+  <li>Le poids, si l'appareil doit tenir dans une poche.</li>
+  <li>La garantie et l'adresse du revendeur au Maroc.</li>
 </ul>
 
 <div class="note">
@@ -207,7 +224,15 @@ PAGES.append(dict(
 </ul>
 <p>Pour un Android à grande batterie (18 à 20 Wh), retirez environ un tiers à ces chiffres. Et si vous rechargez le téléphone en l'utilisant, retirez encore un quart : l'écran et le processeur consomment pendant la charge.</p>
 
-<h2>6. Le test simple après l'achat</h2>
+<h2>6. Le cas du voyage en avion</h2>
+<p>Les compagnies aériennes limitent les batteries lithium en cabine à 100 Wh dans la plupart des cas, et interdisent leur mise en soute. Un 20 000 mAh à 3,7 V fait 74 Wh : il passe. Un 27 000 mAh atteint 100 Wh, la limite exacte. Un 30 000 mAh la dépasse et peut être refusé à l'embarquement.</p>
+<p>La mention en Wh figure parfois sur la coque de l'appareil, à côté des mAh. Si elle n'y est pas, un contrôleur peut refuser la batterie, même si elle est dans les clous. C'est un argument concret pour les marques qui impriment les deux valeurs.</p>
+
+<h2>7. Ce que la capacité dit de la qualité</h2>
+<p>Un fabricant sérieux annonce une capacité mesurée à une tension de référence, et parfois la capacité utile après conversion. Un fabricant approximatif annonce un gros chiffre sans préciser la tension. Deux appareils de 20 000 mAh peuvent donc contenir des cellules très différentes.</p>
+<p>Le prix des cellules est un bon indicateur : une batterie de 20 000 mAh de qualité coûte déjà une part significative du prix de vente. En dessous d'un certain seuil, il n'y a pas de miracle : soit les cellules sont de récupération, soit la capacité est inventée.</p>
+
+<h2>8. Le test simple après l'achat</h2>
 <p>Un power bank neuf, chargé à 100 %, doit recharger un téléphone vidé au moins une fois et demie s'il est annoncé à 10 000 mAh, et trois fois s'il est annoncé à 20 000 mAh. Si vous n'obtenez même pas une recharge complète avec un 10 000 mAh, la capacité annoncée est fausse : c'est le cas le plus fréquent sur les modèles très bon marché.</p>
 
 <div class="note">
@@ -259,6 +284,11 @@ PAGES.append(dict(
 <h2>6. Les câbles, en pratique</h2>
 <p>Un câble USB-A vers USB-C plafonne souvent à 10 ou 15 W, même branché sur un power bank de 30 W. Pour la charge rapide, il faut un câble USB-C vers USB-C, et un port USB-C en sortie. Les câbles très bon marché, vendus en lot, supportent rarement plus de 15 W : c'est le premier suspect quand la charge rapide ne fonctionne pas.</p>
 <p>Un câble court (20 à 30 cm) est plus pratique avec un power bank dans la poche, et il chauffe moins qu'un câble long mal dimensionné. Vérifiez aussi l'état des connecteurs : un connecteur usé fait perdre le contact et la charge s'arrête sans raison apparente.</p>
+
+<h2>6. Le cas de l'iPhone et de l'Android</h2>
+<p>Un iPhone récent charge vite avec un power bank compatible USB Power Delivery, à condition d'utiliser un câble USB-C vers USB-C ou USB-C vers Lightning selon le modèle. Beaucoup de power banks d'entrée de gamme n'ont que des ports USB-A : ils chargeront l'iPhone, mais lentement, et le téléphone affichera parfois « charge lente ».</p>
+<p>Sur Android, la situation dépend du protocole : un Samsung récent charge vite en PD, certains modèles Xiaomi ou Oppo utilisent des protocoles propriétaires qui ne fonctionnent qu'avec leurs chargeurs d'origine. Un power bank universel chargera dans ce cas à une vitesse standard, même s'il annonce 30 W.</p>
+<p>La conclusion pratique : avant d'acheter, cherchez votre modèle de téléphone dans la liste de compatibilité de la fiche, ou vérifiez que le power bank annonce PD et la puissance correspondante.</p>
 
 <div class="note">
 <strong>Le test en une minute</strong>
@@ -313,7 +343,16 @@ PAGES.append(dict(
 <h2>7. Le cas des modèles à câble intégré</h2>
 <p>Ils coûtent 20 à 40 DH de plus et évitent de transporter un câble. Deux réserves : le câble n'est pas remplaçable, et sa longueur est courte, ce qui gêne quand on utilise le téléphone pendant la charge. Si vous prenez ce type de modèle, vérifiez qu'il a aussi des ports classiques, pour pouvoir charger un autre appareil ou remplacer le câble par le vôtre.</p>
 
-<h2>8. La liste courte</h2>
+<h2>8. Les contrefaçons, comment les repérer</h2>
+<p>Les batteries externes sont l'un des produits les plus contrefaits, parce que la capacité est invérifiable à l'œil. Trois signes qui doivent alerter :</p>
+<ul>
+  <li><strong>Un prix trop bas pour la capacité annoncée</strong>, surtout sur les marques connues (Anker, Xiaomi, Samsung).</li>
+  <li><strong>Un emballage sans nom de fabricant, sans adresse, sans mentions de sécurité</strong>, ou avec une faute dans le nom de la marque.</li>
+  <li><strong>Une capacité annoncée supérieure à ce que fait la marque</strong> : si le fabricant ne propose pas de 30 000 mAh, un « 30 000 mAh » à son nom est faux.</li>
+</ul>
+<p>Le test après achat reste le même : compter les recharges réelles. Une contrefaçon annoncée à 20 000 mAh donne souvent une seule recharge de téléphone, et chauffe anormalement pendant la charge.</p>
+
+<h2>9. La liste courte</h2>
 <ol>
   <li>La capacité est-elle crédible pour le prix ?</li>
   <li>La puissance et le protocole sont-ils indiqués en clair ?</li>

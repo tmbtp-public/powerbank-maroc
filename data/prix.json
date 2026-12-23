@@ -106,6 +106,50 @@
       "prix": 499,
       "enseigne": "Connecto",
       "releve": "23/12/2026"
+    },
+    {
+      "modele": "DPLUS DP04 10 000 mAh",
+      "categorie": "compact",
+      "prix": 150,
+      "enseigne": "Electromax",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Power Bank 10 000 mAh Faste",
+      "categorie": "compact",
+      "prix": 155,
+      "prix_barre": 275,
+      "enseigne": "Marjane Mall",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Oryx Power Bank Cube-10 bleu",
+      "categorie": "compact",
+      "prix": 290,
+      "enseigne": "Gigabit",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Plustar PW100S solaire 10 000 mAh",
+      "categorie": "compact",
+      "prix": 299,
+      "enseigne": "Gigabit",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "ANKERRY SD-54 20 000 mAh PD 20 W",
+      "categorie": "vingt",
+      "prix": 239,
+      "prix_barre": 299,
+      "enseigne": "The Good Place",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Power Bank 20 000 mAh",
+      "categorie": "vingt",
+      "prix": 260,
+      "enseigne": "Electroest",
+      "releve": "23/12/2026"
     }
   ]
 }
