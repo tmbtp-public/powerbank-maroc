@@ -1,0 +1,111 @@
+{
+  "releve": "23 décembre 2026",
+  "note": "Prix en dirhams (MAD) relevés le 23 décembre 2026 sur des pages publiques de revendeurs marocains. Les promotions changent vite : vérifiez la fiche avant de commander. Le prix barré est celui affiché avant remise sur la même page.",
+  "items": [
+    {
+      "modele": "Zatec Polymer 5 000 mAh noir",
+      "categorie": "compact",
+      "prix": 119,
+      "enseigne": "Marjane Mall",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Powerbox Smart 10 000 mAh",
+      "categorie": "compact",
+      "prix": 149,
+      "enseigne": "Marjane Mall",
+      "releve": "23/12/2026",
+      "prix_barre": 159
+    },
+    {
+      "modele": "Amaya 10 000 mAh, 4 câbles intégrés",
+      "categorie": "compact",
+      "prix": 160,
+      "enseigne": "Gigabit",
+      "releve": "23/12/2026",
+      "prix_barre": 190
+    },
+    {
+      "modele": "Oryx NP-11N 10 000 mAh",
+      "categorie": "compact",
+      "prix": 182,
+      "enseigne": "Gigabit",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Xiaomi 10 000 mAh 22,5 W, câble USB-C intégré",
+      "categorie": "compact",
+      "prix": 239,
+      "enseigne": "Gigabit",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Power Bank 10 000 mAh QC3.0 18 W",
+      "categorie": "compact",
+      "prix": 299,
+      "enseigne": "Marjane Mall",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Power Bank 10 000 mAh Slim",
+      "categorie": "compact",
+      "prix": 299,
+      "enseigne": "Marjane Mall",
+      "releve": "23/12/2026",
+      "prix_barre": 399
+    },
+    {
+      "modele": "Xiaomi 20 000 mAh 18 W, câble micro-USB",
+      "categorie": "vingt",
+      "prix": 199,
+      "enseigne": "Gigabit",
+      "releve": "23/12/2026",
+      "prix_barre": 249
+    },
+    {
+      "modele": "Batterie PRO+ 20 000 mAh, 67 W PD, écran LCD",
+      "categorie": "vingt",
+      "prix": 229,
+      "enseigne": "Marjane Mall",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Oryx NP-21N 20 000 mAh",
+      "categorie": "vingt",
+      "prix": 249,
+      "enseigne": "Gigabit",
+      "releve": "23/12/2026",
+      "prix_barre": 269
+    },
+    {
+      "modele": "Xiaomi 20 000 mAh 22,5 W, câble intégré",
+      "categorie": "vingt",
+      "prix": 249,
+      "enseigne": "Amkoy",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Xiaomi 20 000 mAh 22,5 W",
+      "categorie": "vingt",
+      "prix": 259,
+      "enseigne": "Gigabit",
+      "releve": "23/12/2026",
+      "prix_barre": 299
+    },
+    {
+      "modele": "Anker 325 PowerCore 20K, 20 000 mAh",
+      "categorie": "premium",
+      "prix": 399,
+      "enseigne": "Amkoy",
+      "releve": "23/12/2026",
+      "prix_barre": 449
+    },
+    {
+      "modele": "Anker Power Bank 20 000 mAh 30 W (A1384)",
+      "categorie": "premium",
+      "prix": 499,
+      "enseigne": "Connecto",
+      "releve": "23/12/2026"
+    }
+  ]
+}
